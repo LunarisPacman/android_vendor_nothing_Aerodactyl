@@ -47,8 +47,6 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/MNL_Config.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/VideoLog_dynamic.xml:$(TARGET_COPY_OUT_VENDOR)/etc/VideoLog_dynamic.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/aac_richtap.config:$(TARGET_COPY_OUT_VENDOR)/etc/aac_richtap.config \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/apdb/APDB_MT6886___W2526:$(TARGET_COPY_OUT_VENDOR)/etc/apdb/APDB_MT6886___W2526 \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/apdb/APDB_MT6886___W2526_ENUM:$(TARGET_COPY_OUT_VENDOR)/etc/apdb/APDB_MT6886___W2526_ENUM \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/audio_device.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_device.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/audio_param/AudioParamOptions_mgvi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions_mgvi.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/audio_param/AudioParamOptions_vext.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions_vext.xml \
@@ -329,8 +327,6 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/smartpa_param/tfa98xx_music.bin:$(TARGET_COPY_OUT_VENDOR)/etc/smartpa_param/tfa98xx_music.bin \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/smartpa_param/tfa98xx_ringtone.bin:$(TARGET_COPY_OUT_VENDOR)/etc/smartpa_param/tfa98xx_ringtone.bin \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/smartpa_param/tfa98xx_voice.bin:$(TARGET_COPY_OUT_VENDOR)/etc/smartpa_param/tfa98xx_voice.bin \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/smsdbvisitor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/smsdbvisitor.xml \
-    vendor/nothing/Aerodactyl/proprietary/vendor/etc/special_pws_channel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/special_pws_channel.xml \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/st21nfc_conf.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st21nfc_conf.txt \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/st54j_conf.txt:$(TARGET_COPY_OUT_VENDOR)/etc/st54j_conf.txt \
     vendor/nothing/Aerodactyl/proprietary/vendor/etc/thermal/disable_skin_control.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal/disable_skin_control.conf \
@@ -449,9 +445,6 @@ PRODUCT_PACKAGES += \
     libarcsoft_night_video \
     libarmnn \
     libarmnn_ndk.mtk.vndk \
-    libasn1c_core \
-    libasn1c_mapi \
-    libasn1c_mdmi \
     libaudio_param_parser-vnd \
     libaudiocompensationfilter_vendor \
     libaudiocompensationfilterc \
@@ -585,11 +578,8 @@ PRODUCT_PACKAGES += \
     libmvpu_runtime_pub \
     libmvpuop_mtk_cv \
     libmvpuop_mtk_nn \
-    libneuroeara \
     libneuron_adapter_mc \
     libneuron_graph_delegate.mtk_vendor \
-    libneuron_platform \
-    libneuropilot_hal_utils \
     libnir_neon_driver_ndk.mtk.vndk \
     libnpagent \
     libnpagent_server \
@@ -599,7 +589,6 @@ PRODUCT_PACKAGES += \
     libnxp_extamp_intf \
     libnxpsmartpaparser \
     liboemcrypto \
-    libpixelflinger \
     libpqframework \
     libpqhdrmetaparser \
     libpqsharememory \
@@ -625,9 +614,6 @@ PRODUCT_PACKAGES += \
     libstorage_otp \
     libsysenv \
     libtflite_mtk_vendor \
-    libtranslator_mapi_v3.0 \
-    libtranslator_mdmi_v2.8.2 \
-    libtranslator_utils \
     libtrm \
     libudf \
     liburee_meta_drmkeyinstall \
@@ -1016,7 +1002,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.composer_ext@1.0 \
     vendor.mediatek.hardware.gnss.batching-V1-ndk \
     vendor.mediatek.hardware.lbs@1.0 \
-    vendor.mediatek.hardware.mdmonitor@1.0 \
     vendor.mediatek.hardware.mmagent@1.0 \
     vendor.mediatek.hardware.mmagent@1.1 \
     vendor.mediatek.hardware.mmlpq-V2-ndk \
@@ -1133,7 +1118,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.apuware.xrp-V1-ndk \
     vendor.mediatek.hardware.apuware.xrp@1.0 \
     vendor.mediatek.hardware.apuware.xrp@2.0 \
-    vendor.mediatek.hardware.mtkradioex@3.0 \
     vendor.mediatek.hardware.videotelephony-V1-ndk \
     vendor.mediatek.hardware.videotelephony@1.0 \
     NothingAudioEffectService \
@@ -1199,13 +1183,11 @@ PRODUCT_PACKAGES += \
     lbs_hidl_service \
     mcDriverDaemon \
     mnld \
-    jpegtool \
     mtk_agpsd \
     muxreport \
     ntf-service \
     nvram_daemon \
     thermal_core \
-    thermal_intf \
     wlan_assistant \
     vtservice
 
@@ -1241,7 +1223,6 @@ PRODUCT_PACKAGES += \
     vendor_bin_crossbuild_DataSet_SQLiteModule_db_tuning_DB_aov_ISP_info_db \
     vendor_bin_hw_android_hardware_graphics_allocator@4_0-service-mediatek \
     vendor_bin_hw_camerahalserver \
-    vendor_bin_jpegtool \
     vendor_lib64_egl_libGLES_mali_so \
     vendor_lib64_hw_audio_primary_mt6886_so \
     vendor_lib64_hw_gatekeeper_trustonic_so \
